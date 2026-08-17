@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BirthdayOS 🌸</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="app">
+
+    <!-- STAGE 1 -->
+    <section class="stage active" id="stage1">
+
+      <div class="console-window">
+
+        <div class="console-top">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="console-title">BirthdayOS Terminal</span>
+        </div>
+
+        <div class="console-body">
+
+          <div class="console-logo">
+            BIRTHDAY<span>OS</span>
+          </div>
+
+          <div id="consoleOutput" class="console-output"></div>
+
+          <button id="startBtn" class="main-btn">
+            START SURPRISE 🌸
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- STAGE 2 -->
+    <section class="stage" id="stage2">
+
+      <div class="stage-card">
+
+        <div class="small-label">MINI GAME 01</div>
+
+        <h1>Pop the Balloons 🎈</h1>
+
+        <p class="instruction">
+          Pop only the balloons with the target color!
+        </p>
+
+        <div id="targetColor" class="target-color">
+          POP ONLY: PINK
+        </div>
+
+        <div class="score">
+          Score:
+          <span id="balloonScore">0</span>/8
+        </div>
+
+        <div id="balloonFeedback" class="feedback">
+          Find the correct balloons! 🎈
+        </div>
+
+        <div id="balloonArea" class="game-area"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- STAGE 3 -->
+    <section class="stage" id="stage3">
+
+      <div class="stage-card">
+
+        <div class="small-label">A LITTLE SOMETHING 💌</div>
+
+        <h1>A Message For You</h1>
+
+        <div id="envelope" class="envelope">
+
+          <div class="envelope-back"></div>
+
+          <div class="letter">
+
+            <div class="letter-heart">💙</div>
+
+            <h2>For Flower 🌸</h2>
+
+            <p>
+              There's a little message waiting inside.
+            </p>
+
+            <span>
+              Open it when you're ready ✨
+            </span>
+
+          </div>
+
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+
+        </div>
+
+        <button id="openEnvelopeBtn" class="main-btn">
+          Open the Letter 💌
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- STAGE 4 -->
+    <section class="stage" id="stage4">
+
+      <div class="stage-card">
+
+        <div class="small-label">MINI GAME 02</div>
+
+        <h1>Catch the Hearts ❤️</h1>
+
+        <p class="instruction">
+          Catch only the red hearts!
+        </p>
+
+        <div class="game-info">
+
+          <div>
+            ❤️ <span id="heartScore">0</span>
+          </div>
+
+          <div>
+            ⏱️ <span id="heartTimer">15</span>
+          </div>
+
+        </div>
+
+        <div id="heartMessage" class="game-message">
+          Get ready! ❤️
+        </div>
+
+        <div id="heartArea" class="game-area heart-area"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- STAGE 5 -->
+    <section class="stage" id="stage5">
+
+      <div class="stage-card">
+
+        <div class="small-label">ONE MORE THING 🎁</div>
+
+        <h1>A Little Gift</h1>
+
+        <p class="instruction">
+          Tap the gift to open it...
+        </p>
+
+        <div id="gift" class="gift">
+
+          <div class="gift-glow"></div>
+
+          <div class="gift-box">
+
+            <div class="gift-body"></div>
+            <div class="gift-lid"></div>
+            <div class="gift-ribbon vertical"></div>
+            <div class="gift-ribbon horizontal"></div>
+
+          </div>
+
+        </div>
+
+        <div id="giftMessage" class="gift-message">
+
+          <h2>You found it! ✨</h2>
+
+          <p>
+            Now for the final surprise...
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- STAGE 6 -->
+    <section class="stage" id="stage6">
+
+      <div class="stage-card cake-stage">
+
+        <div class="small-label">THE FINAL MOMENT 🎂</div>
+
+        <h1>Make a Wish ✨</h1>
+
+        <p id="cakeInstruction" class="instruction">
+          Make a wish, then blow the candle! 🕯️
+        </p>
+
+        <div class="cake-scene">
+
+          <div class="cake-glow"></div>
+          <div class="cake-shadow"></div>
+
+          <div id="cake" class="cake">
+
+            <div class="cake-top">
+              <div class="cake-cream"></div>
+
+              <span class="strawberry s1">🍓</span>
+              <span class="strawberry s2">🍓</span>
+              <span class="strawberry s3">🍓</span>
+            </div>
+
+            <div class="cake-layer layer-one"></div>
+            <div class="cake-layer layer-two"></div>
+
+            <div class="cake-drip drip1"></div>
+            <div class="cake-drip drip2"></div>
+            <div class="cake-drip drip3"></div>
+            <div class="cake-drip drip4"></div>
+
+            <div class="candle">
+              <div id="flame" class="flame"></div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <button id="blowBtn" class="main-btn">
+          Blow the Candle 🕯️
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- STAGE 7 -->
+    <section class="stage final-stage" id="stage7">
+
+      <div id="fireworks"></div>
+      <div id="confetti"></div>
+
+      <div class="final-content">
+
+        <div class="final-sparkles">
+          ✨ 🌸 ✨
+        </div>
+
+        <div class="final-heading">
+          HAPPY
+        </div>
+
+        <div class="final-name">
+          BIRTHDAY, FLOWER 🌸
+        </div>
+
+        <div id="finalMessageBox"></div>
+
+        <button id="replayBtn" class="main-btn">
+          Experience Again 🔄
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <audio id="birthdayMusic" loop preload="auto">
+    <source src="birthday.mp3" type="audio/mpeg">
+  </audio>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
